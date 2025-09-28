@@ -1,0 +1,15 @@
+# Web UI
+streamlit==1.49.1
+
+# HTTP 클라이언트
+requests==2.32.5
+httpx==0.28.1
+
+# 유틸리티
+plotly==6.3.0
+
+# 파일 처리
+python-multipart==0.0.20
+
+# 기타
+python-dotenv==1.1.1

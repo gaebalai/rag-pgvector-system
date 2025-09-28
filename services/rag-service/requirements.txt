@@ -1,0 +1,19 @@
+# RAG Service 의존성 (Ollama 전용 · Python 3.13 대응)
+fastapi==0.117.1
+uvicorn==0.36.0
+pydantic==2.10.3
+httpx==0.28.1
+loguru==0.7.2
+sqlalchemy==2.0.36
+psycopg==3.2.3
+psycopg-binary==3.2.3
+tiktoken==0.11.0
+numpy==2.2.1
+
+# 임베디드 모델 (Python 3.13 대응 · 경량판)
+transformers==4.56.2
+torch==2.8.0
+scikit-learn==1.6.0
+
+# 기타
+python-multipart==0.0.20
